@@ -2,10 +2,6 @@
 
 A simple web page to list the current cancel culture trends.
 
-## Idea
-
-Overview of 
-
 ## [IMPORTANT] Considerations
 
 * Neutral & factual overview of the cancel culture trends.
@@ -19,7 +15,7 @@ Overview of
   * Organisations
   * Events
   * Statements
-* Deep Dive: Details into the cancel culture trends 
+* Deep Dive: Details into the cancel culture trends
   * Source of truth
   * Timeline
   * Strength of the trend(reach of the cancel culture trend)
@@ -48,3 +44,18 @@ Overview of
 
 * Involved: To whom the cancel culture trend is related to.
 * Participated: Who choose to support the cancel culture trend.
+
+## Conventions
+
+* [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+* [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+* [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
+
+## Contributors
+
+* Vishnuprakash P
+  * [GitHub](https://github.com/vishkashpvp)
+  * [Mail](mailto:vishkash.k@gmail.com)
+* Hafeezz
+  * [GitHub](https://github.com/hafeezzshs)
+  * [Mail](mailto:hafeezz.dev@gmail.com)
